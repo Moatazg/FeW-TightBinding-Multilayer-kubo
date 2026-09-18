@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# Interpolation/ is a separate repo (Moatazg/financial-analysis-toolkit)
+# that happens to live in this directory. It is tracked and pushed on its
+# own; it must not be swallowed into this tree as files or a gitlink.
+Interpolation/
